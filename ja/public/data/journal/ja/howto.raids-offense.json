@@ -1,0 +1,62 @@
+{
+  "id": "howto.raids-offense",
+  "title": "襲撃: 攻撃",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "襲撃は艦隊メニューからいつでも開始できます。襲撃で敵プレイヤーからアルファ鉱石を奪いましょう。"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/fleet.png",
+      "width": 36,
+      "text": "襲撃の間、艦隊は敵の惑星へ向かうため、自分のアルファ基地は**守りが手薄**になります。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-ore.png",
+      "width": 36,
+      "text": "敵の在庫にある**アルファ鉱石**は、襲撃で奪うことができます。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cmd-icon.png",
+      "width": 32,
+      "text": "**司令艦**を守りましょう。司令艦が破壊されると戦闘に敗れ、手ぶらで撤退することになります。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/enemy-shield-health.png",
+      "width": 36,
+      "text": "敵の司令艦を破壊すると、敵の**惑星防衛**の**突破**が始まります。カウントダウンがゼロになると戦闘に勝利し、敵の鉱石を手に入れます。"
+    },
+    {
+      "type": "p",
+      "text": "襲撃の間、敵の鉱石は敵の**司令艦**と**惑星防衛**によって守られています。敵の司令艦を破壊しましょう! 惑星防衛を突破できるのは、司令艦が駐留していないときだけです。"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/enemy-secure.png",
+      "width": 72,
+      "text": "敵の司令艦が駐留している限り、敵の惑星防衛は安全で、突破できません。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/enemy-vulnerable.png",
+      "width": 72,
+      "text": "敵の司令艦が出撃中か破壊されると、敵の防衛は**無防備**になります。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/enemy-breach.png",
+      "width": 72,
+      "text": "敵の防衛が無防備になると、あなたの部隊が自動で突破を始めます。カウントダウンがゼロになると、敵の鉱石を奪えます!"
+    }
+  ]
+}

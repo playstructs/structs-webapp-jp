@@ -11,14 +11,26 @@
 // __ja.account creates the account at sign-up without showing its recovery
 // key, and offers Download Player in place of Log Out (account.js).
 import terms from './terms.json';
+import copyUi from '../copy/ui.json';
+import copyObjectives from '../copy/objectives.json';
+import copySequences from '../copy/sequences.json';
 import {guild} from './guild.js';
 import {recovery} from './recovery.js';
 import {account} from './account.js';
 
 const lookup = new Map(Object.entries(terms));
+
+// __ja.copy: Japanese for webapp's keyed copy (js/i18n/Copy.js: the Performance
+// Review, ticker and Journal), from ja/copy/, with the guild's words filled in.
+const WORDS = __JA_CONFIG__.words;
+const copy = Object.freeze(Object.fromEntries(
+  Object.entries({...copyUi, ...copyObjectives, ...copySequences}).map(([key, text]) => [key, text.replace(/{{(\w+)}}/g, (match, name) => WORDS[name.toLowerCase()] ?? match)]),
+));
 const reported = new Set();
 
 globalThis.__ja = Object.freeze({
+
+  copy,
 
   guild,
 

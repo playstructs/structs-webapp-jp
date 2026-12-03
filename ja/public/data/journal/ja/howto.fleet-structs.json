@@ -1,0 +1,24 @@
+{
+  "id": "howto.fleet-structs",
+  "title": "艦隊ストラクト",
+  "blocks": [
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/tank-icon.png",
+      "width": 32,
+      "text": "**艦隊ストラクト**は、戦車や戦艦など、艦隊を構成する戦闘機械です。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/fleet.png",
+      "width": 36,
+      "text": "艦隊ストラクトは**艦隊マス**に配備できます。マスを選択すると、そこに配備できるストラクトを確認できます。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cmd-icon.png",
+      "width": 32,
+      "text": "**司令艦**が惑星を離れたり襲撃に出たりすると、艦隊も同行します。惑星ストラクトはその場に残ります。"
+    }
+  ]
+}

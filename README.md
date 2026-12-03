@@ -2,7 +2,7 @@
 
 The [structs-webapp](https://github.com/playstructs/structs-webapp) game client,
 in Japanese. structs-webapp is a git submodule (`structs-webapp/`, following its
-`main`) and its client is built as it is: its own JavaScript, page, styles and
+`objectives` branch: the Performance Review, the Journal and the ticker) and its client is built as it is: its own JavaScript, page, styles and
 art, with its webpack configuration as the starting point. What this repository
 adds is the overlay in [`ja/`](ja/README.md), applied while webpack reads
 webapp's sources. Nothing in the submodule is edited, so a newer structs-webapp
@@ -49,6 +49,18 @@ a bearer token, since a guild's session cookie would be third-party here.
 | Endpoint | `https://seiken.structs.zone/guild.json` |
 | Sign-up (TSA) | player `1-14690` (`structs1ezyhq6q940m6wva25zgjrkzs7sdn34fk0972ca`), the host's proxy-join signer: 512 (GuildMembership) on `0-15`, 1024 (SubstationConnection) on `4-26` |
 
+
+## The Performance Review and the Journal
+
+The objectives branch looks its newer text up by key (`js/i18n/Copy.js`) and
+reads the Journal from `/data/journal/<language>/`. The page is always in
+Japanese (`ja/patches.cjs`): `ja/copy/` holds the keyed copy and
+`ja/public/data/journal/ja/` the Journal (How to Play and the Codex),
+with English wherever either lacks something. `node ja/content.cjs` checks
+both (the audit runs it too); after translating, `node ja/content.cjs --record`
+records the English they were made from, so a later change upstream is
+reported as stale.
+
 ## Sign-up and the player's key
 
 As in structs-kor: sign-up has no recovery key section, and the Account page has
@@ -61,7 +73,7 @@ with) where webapp has Log Out (`ja/runtime/account.js`).
 npm run update:webapp
 ```
 
-This moves the submodule to the latest `main`, installs its dependencies and
+This moves the submodule to the latest `objectives`, installs its dependencies and
 runs the audit: `stale` (English changed), `untranslated` (new English),
 `orphan`, `broken` and `mismatch`. `npm test` fails while any remain. Commit the
 submodule pointer together with the overlay.

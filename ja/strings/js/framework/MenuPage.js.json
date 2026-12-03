@@ -1,7 +1,8 @@
 {
   "'FLEET',": "'艦隊',",
   "'GUILD',": "'ギルド',",
-  "'ACCOUNT',": "'アカウント',",
+  "'JOURNAL',": "'日誌',",
+  "'Settings'": "'設定'",
   "'Structs'": "'ストラクト'",
   "Member Roster": "メンバー名簿"
 }

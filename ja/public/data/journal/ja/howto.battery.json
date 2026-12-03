@@ -1,0 +1,38 @@
+{
+  "id": "howto.battery",
+  "title": "バッテリー",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "**バッテリー**はプレイヤーの行動の動力源です。ほとんどの行動には**バッテリーコスト**があります。バッテリーは時間とともに自動でチャージされます。"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/battery-level.png",
+      "width": 60,
+      "text": "現在の**バッテリー残量**はアクションバーで確認できます。バッテリーは目盛りが上がるほど、チャージに時間がかかります。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/battery-empty.png",
+      "width": 60,
+      "text": "行動を使うたびに、**バッテリーはすべて消費されます。** 行動は計画的に選びましょう。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defensive-button.png",
+      "width": 44,
+      "text": "アクションボタンや能力アイコンなどの行動を**長押し**すると、必要な最低バッテリーコストが表示されます。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cheatsheet.png",
+      "width": 186,
+      "side": "right",
+      "text": "[[例:]] SAMランチャーのRPTRミサイル能力には、最低2のバッテリー残量が必要です。残量3の状態で発動すると、バッテリーはすべて消費されます。"
+    }
+  ]
+}

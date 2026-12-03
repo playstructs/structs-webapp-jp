@@ -1,0 +1,33 @@
+{
+  "objectives.panel.title": "目標",
+  "objectives.panel.dismiss": "閉じる",
+  "objectives.category.performance-review": "人事考課",
+  "objectives.cheatsheet.title": "考課目標",
+
+  "ticker.alpha-ore": "+{n} アルファ鉱石",
+  "ticker.alpha-matter": "+{n} アルファマター",
+  "ticker.deployed": "配備完了",
+  "ticker.objectives-updated": "目標が更新されました",
+  "ticker.unlocked-howto": "遊び方: {title}",
+  "ticker.unlocked-codex": "銀河百科: {title}",
+  "ticker.unlocked-feature": "{name}が解放されました",
+
+  "journal.title": "日誌",
+  "journal.codex": "銀河百科",
+  "journal.howto": "遊び方",
+  "journal.performance-review": "人事考課",
+  "journal.unread": "未読 {n}件",
+  "journal.new": "[新着]",
+  "journal.entry": "項目",
+  "journal.details": "詳細",
+  "journal.data": "データ",
+  "journal.subtitle.planetary-struct": "惑星ストラクト",
+  "journal.subtitle.fleet-struct": "艦隊ストラクト",
+  "journal.section.basics": "基本",
+  "journal.section.combat-fundamentals": "戦闘の基礎",
+  "journal.section.raids": "襲撃",
+  "journal.section.galactic-history": "銀河の歴史",
+  "journal.section.science-technology": "科学と技術",
+  "journal.section.structs-conglomerate": "ストラクト連合",
+  "journal.section.struct-variants": "ストラクトの種類"
+}

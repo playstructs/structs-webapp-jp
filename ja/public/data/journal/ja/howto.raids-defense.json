@@ -1,0 +1,68 @@
+{
+  "id": "howto.raids-defense",
+  "title": "襲撃: 防衛",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "アルファ鉱石を使用可能なアルファマターに精製するには時間がかかります。その間、アルファ基地とその鉱石備蓄を守らなければなりません。"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cmd-icon.png",
+      "width": 32,
+      "text": "**襲撃**では、敵の司令艦が艦隊を率いてあなたのアルファ基地に攻め込みます。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defender-32.png",
+      "width": 32,
+      "text": "敵プレイヤーは、いつでもあなたのアルファ基地に襲撃を仕掛けられます。重要なストラクトは必ず**護衛**しておきましょう。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-ore.png",
+      "width": 36,
+      "text": "在庫にある**アルファ鉱石**は、襲撃者に奪われるおそれがあります。鉱石を精製して襲撃から守りましょう。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/shield-health.png",
+      "width": 36,
+      "text": "敵が鉱石を奪うには、あなたの**惑星防衛**を**突破**しなければなりません。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/skull-small.png",
+      "width": 32,
+      "text": "敵の司令艦を破壊すれば、襲撃者を**撃退**して撤退させられます。"
+    },
+    {
+      "type": "p",
+      "text": "襲撃の間、鉱石は**司令艦**と**惑星防衛**によって守られています。司令艦を守り抜きましょう! 敵が惑星防衛を突破できるのは、司令艦が駐留していないときだけです。"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defenses-secure.png",
+      "width": 72,
+      "text": "司令艦が駐留している限り、惑星防衛は安全で、突破されることはありません。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/breach-underway.png",
+      "width": 72,
+      "text": "司令艦が出撃中だと、防衛は無防備になります。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defenses-vulnerable.png",
+      "width": 72,
+      "text": "司令艦が破壊されると、敵の突破が自動で始まります。カウントダウンがゼロになると、鉱石が奪われます!"
+    }
+  ]
+}

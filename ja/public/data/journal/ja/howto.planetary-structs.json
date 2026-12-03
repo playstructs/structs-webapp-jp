@@ -1,0 +1,30 @@
+{
+  "id": "howto.planetary-structs",
+  "title": "惑星ストラクト",
+  "blocks": [
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/extractor-icon.png",
+      "width": 32,
+      "text": "**惑星ストラクト**は、採掘機や精製所など、各惑星のアルファ基地を構成する恒久的な施設です。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cannons-icon.png",
+      "width": 32,
+      "text": "惑星ストラクトには、資源の獲得、防衛の強化、エネルギーの生産など、さまざまな**役割**があります。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/beacon-icon.png",
+      "width": 32,
+      "text": "惑星ストラクトは、**惑星ビーコン**のあるマスにしか配備できません。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cmd-icon.png",
+      "width": 32,
+      "text": "司令艦が新しいアルファ基地を築くために**出発**しても、惑星ストラクトはその場に残ります。"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "howto.weapon-types",
+  "title": "兵器の種類",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "ストラクトの兵器には2つの種類があります:"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/ballistic-weapon.png",
+      "width": 24,
+      "text": "**実弾兵器**"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/smart-weapon.png",
+      "width": 24,
+      "text": "**スマート兵器**"
+    },
+    {
+      "type": "p",
+      "text": "特定の種類の攻撃を無効化できる**防御能力**を持つストラクトもあります。手痛い失敗を避けるため、兵器の種類に注意しましょう。"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/signal-jamming-example.png",
+      "width": 128,
+      "side": "right",
+      "text": "[[例:]] あなたが**スマート兵器**で敵の戦艦を攻撃します。敵の戦艦は**ジャミング**能力で防御に成功し、ダメージを回避します。"
+    }
+  ]
+}

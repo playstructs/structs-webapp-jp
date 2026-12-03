@@ -1,0 +1,49 @@
+{
+  "id": "howto.counter-attacks",
+  "title": "反撃",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "多くのストラクトは、敵の攻撃に**反撃**で応じる能力を持っています。"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/counter-indicator.png",
+      "width": 48,
+      "text": "反撃能力を持つストラクトは、敵に狙われると自動で**反撃**を試みます。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/land-30.png",
+      "width": 36,
+      "text": "反撃で狙える**戦域**には限りがあります。ストラクトの能力を確認し、どの戦域に反撃できるかを把握しましょう。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defender-block.png",
+      "width": 48,
+      "text": "護衛は反撃によるダメージを**防げません**。反撃のダメージは、必ず反撃を引き起こしたストラクトに与えられます。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defender-counter.png",
+      "width": 48,
+      "text": "**護衛**は、可能であれば、守っているストラクトに代わって反撃します。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/adv.-counterattack.png",
+      "width": 36,
+      "text": "**強化反撃**など、特殊な反撃能力を持つストラクトもあります。各ストラクトの能力を確認し、その性能を把握しましょう。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/counter-example.png",
+      "width": 128,
+      "text": "[[例:]] 敵のSAMランチャーが、反撃能力を持つプレイヤーのステルス爆撃機を攻撃します。これに応じてプレイヤーのステルス爆撃機は自動で反撃し、敵のSAMランチャーに1ダメージを与えます。"
+    }
+  ]
+}

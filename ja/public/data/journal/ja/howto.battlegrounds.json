@@ -1,0 +1,48 @@
+{
+  "id": "howto.battlegrounds",
+  "title": "戦域",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "どの惑星マップも、2つ以上の**戦域**で構成されています。戦域は次のとおりです:"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/land.png",
+      "width": 24,
+      "text": "**陸上**"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/water.png",
+      "width": 24,
+      "text": "**水上**"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/air.png",
+      "width": 24,
+      "text": "**空中**"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/space.png",
+      "width": 24,
+      "text": "**宇宙**"
+    },
+    {
+      "type": "p",
+      "text": "ストラクトは、配備できる戦域が限られています。たとえば、戦車は陸上にしか配備できません。"
+    },
+    {
+      "type": "p",
+      "text": "ストラクトの攻撃能力は、狙える戦域が限られています。たとえば、SAMランチャーのRPTRミサイルは空中と宇宙しか狙えません。ストラクトとその能力を確認し、戦域が性能にどう影響するかを把握しましょう。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/battlegroundexample.png",
+      "width": 128,
+      "text": "[[例:]] ステルス爆撃機は**空中**ユニットで、**陸上**と**水上**のストラクトを狙えます。**空中**ユニットを攻撃できるストラクトには弱いです。"
+    }
+  ]
+}

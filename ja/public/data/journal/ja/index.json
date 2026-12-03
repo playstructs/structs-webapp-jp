@@ -1,0 +1,150 @@
+{
+  "lists": {
+    "howto": [
+      {
+        "title": "基本",
+        "ids": [
+          "howto.structs-basics",
+          "howto.alpha-matter",
+          "howto.battery",
+          "howto.energy",
+          "howto.action-bar",
+          "howto.battlegrounds",
+          "howto.fleet-structs",
+          "howto.planetary-structs"
+        ]
+      },
+      {
+        "title": "戦闘の基礎",
+        "ids": [
+          "howto.weapon-types",
+          "howto.counter-attacks",
+          "howto.defending-structs"
+        ]
+      },
+      {
+        "title": "襲撃",
+        "ids": [
+          "howto.raids-defense",
+          "howto.raids-offense",
+          "howto.planetary-defenses"
+        ]
+      }
+    ],
+    "codex": [
+      {
+        "title": "銀河の歴史",
+        "ids": [
+          "codex.alpha-star-council",
+          "codex.alpha-matter-and-galactic-development",
+          "codex.history-of-alpha-mining",
+          "codex.pre-alpha-species",
+          "codex.naros-3-incident",
+          "codex.hoag-incident",
+          "codex.alpha-mining-and-colonization",
+          "codex.alpha-matter-and-the-black-market",
+          "codex.raids-and-alpha-base-defense",
+          "codex.keldar-insurgency"
+        ]
+      },
+      {
+        "title": "科学と技術",
+        "ids": [
+          "codex.alpha-matter",
+          "codex.space-distortion-field",
+          "codex.smart-weapons",
+          "codex.space-distortion-shell",
+          "codex.ballistic-weapons",
+          "codex.space-distortion-drive",
+          "codex.signal-jamming",
+          "codex.kinetic-shields",
+          "codex.alpha-relay-web",
+          "codex.alpha-base"
+        ]
+      },
+      {
+        "title": "ストラクト連合",
+        "ids": [
+          "codex.overview",
+          "codex.first-contact",
+          "codex.civilization-governance",
+          "codex.structs-culture",
+          "codex.structs-sentience",
+          "codex.structs-military"
+        ]
+      },
+      {
+        "title": "ストラクトの種類",
+        "ids": [
+          "codex.command-ship",
+          "codex.ls-0-laser-sword-ore-extractor",
+          "codex.gr-3-greybox-ore-refinery"
+        ]
+      }
+    ]
+  },
+  "titles": {
+    "howto.structs-basics": "ストラクトの基本",
+    "howto.alpha-matter": "アルファマター",
+    "howto.battery": "バッテリー",
+    "howto.energy": "エネルギー",
+    "howto.action-bar": "アクションバー",
+    "howto.battlegrounds": "戦域",
+    "howto.fleet-structs": "艦隊ストラクト",
+    "howto.planetary-structs": "惑星ストラクト",
+    "howto.weapon-types": "兵器の種類",
+    "howto.counter-attacks": "反撃",
+    "howto.defending-structs": "ストラクトの護衛",
+    "howto.raids-defense": "襲撃: 防衛",
+    "howto.raids-offense": "襲撃: 攻撃",
+    "howto.planetary-defenses": "惑星防衛",
+    "codex.alpha-star-council": "アルファ星評議会",
+    "codex.alpha-matter-and-galactic-development": "アルファマターと銀河の発展",
+    "codex.history-of-alpha-mining": "アルファ採掘の歴史",
+    "codex.pre-alpha-species": "アルファ以前の種族",
+    "codex.naros-3-incident": "Naros-3事件",
+    "codex.hoag-incident": "ホーグ事件",
+    "codex.alpha-mining-and-colonization": "アルファ採掘と植民",
+    "codex.alpha-matter-and-the-black-market": "アルファマターと闇市場",
+    "codex.raids-and-alpha-base-defense": "襲撃とアルファ基地の防衛",
+    "codex.keldar-insurgency": "Keldarの反乱",
+    "codex.alpha-matter": "アルファマター",
+    "codex.space-distortion-field": "空間歪曲フィールド",
+    "codex.smart-weapons": "スマート兵器",
+    "codex.space-distortion-shell": "空間歪曲シェル",
+    "codex.ballistic-weapons": "実弾兵器",
+    "codex.space-distortion-drive": "空間歪曲ドライブ",
+    "codex.signal-jamming": "ジャミング",
+    "codex.kinetic-shields": "運動エネルギーシールド",
+    "codex.alpha-relay-web": "アルファ中継網",
+    "codex.alpha-base": "アルファ基地",
+    "codex.overview": "概要",
+    "codex.first-contact": "ファーストコンタクト",
+    "codex.civilization-governance": "文明と統治",
+    "codex.structs-culture": "文化",
+    "codex.structs-sentience": "知性",
+    "codex.structs-military": "軍事",
+    "codex.command-ship": "ST-21「Spearpoint」司令艦",
+    "codex.ls-0-laser-sword-ore-extractor": "LS-0「Laser Sword」鉱石採掘機",
+    "codex.gr-3-greybox-ore-refinery": "GR-3「Greybox」鉱石精製所",
+    "codex.field-generator": "MG-4「Magenta」野外発電機",
+    "codex.t70-shieldwall-orbital-shield-generator": "T70「Shieldwall」軌道シールド発生装置",
+    "codex.ob-6-observer-jamming-satellite": "OB-6「Observer」ジャミング衛星",
+    "codex.hs-99-hardshell-ore-bunker": "HS-99「Hardshell」鉱石バンカー",
+    "codex.lk-7-lookout-planetary-defense-cannon": "LK-7「Lookout」惑星防衛砲",
+    "codex.hs-5-homestead-continental-power-plant": "HS-5「Homestead」大陸発電所",
+    "codex.cs-8-constellation-world-engine": "CS-8「Constellation」ワールドエンジン",
+    "codex.ct-c-cataclysm-battleship": "CT-C「Cataclysm」戦艦",
+    "codex.gb-1-gambit-starfighter": "GB-1「Gambit」宇宙戦闘機",
+    "codex.sk-4-skylight-frigate": "SK-4「Skylight」フリゲート",
+    "codex.sq-11-squall-pursuit-fighter": "SQ-11「Squall」追撃戦闘機",
+    "codex.rt-4-rolling-thunder-stealth-bomber": "RT-4「Rolling Thunder」ステルス爆撃機",
+    "codex.skmr-skimmer-high-altitude-interceptor": "SKMR「Skimmer」高高度迎撃機",
+    "codex.ac-4-archer-mobile-artillery": "AC-4「Archer」自走砲",
+    "codex.br-9-breakaway-tank": "BR-9「Breakaway」戦車",
+    "codex.lg-5-longshot-sam-launcher": "LG-5「Longshot」SAMランチャー",
+    "codex.hd-44-hydra-ocean-cruiser": "HD-44「Hydra」海洋巡洋艦",
+    "codex.kr-3-kraken-destroyer": "KR-3「Kraken」駆逐艦",
+    "codex.lv-2-leviathan-submersible": "LV-2「Leviathan」潜水艦"
+  }
+}

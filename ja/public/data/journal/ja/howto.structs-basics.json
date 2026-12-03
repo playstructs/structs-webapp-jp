@@ -1,0 +1,37 @@
+{
+  "id": "howto.structs-basics",
+  "title": "ストラクトの基本",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "ストラクトは宇宙を舞台にした戦略ゲームです。あなたは高度な機械種族「ストラクト」を指揮し、銀河文明の燃料であるアルファマターの獲得を目指します。"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-ore.png",
+      "width": 36,
+      "text": "惑星から惑星へと渡り歩き、アルファ基地を築いてアルファ鉱石を採取しましょう。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defender-32.png",
+      "width": 32,
+      "text": "ストラクトの軍勢を築き、プレイヤー同士の戦いで襲撃者からアルファ基地を守りましょう。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/attacker-32.png",
+      "width": 32,
+      "text": "敵プレイヤーに襲撃を仕掛け、アルファ鉱石を奪いましょう。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-matter.png",
+      "width": 36,
+      "text": "鉱石をアルファマターに精製し、軍勢の燃料にしたり、ギルドリアクターに注入してギルドの成長に役立てたりしましょう。"
+    }
+  ]
+}

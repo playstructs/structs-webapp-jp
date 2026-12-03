@@ -1,0 +1,37 @@
+{
+  "id": "howto.energy",
+  "title": "エネルギー",
+  "blocks": [
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/power-info.png",
+      "width": 108,
+      "side": "right",
+      "text": "すべてのストラクトは、動くのに**エネルギー**を必要とします。ストラクトに供給するエネルギーが足りないと、不足が解消されるまで戦力は機能を停止します。現在の**エネルギー消費と供給**は、HUDの左上で確認できます。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/guild-icon.png",
+      "width": 24,
+      "text": "どのギルドも、メンバーにエネルギーを供給しています。供給量は需要と供給、その他の要因によって変わります。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-matter.png",
+      "width": 36,
+      "text": "プレイヤーはギルドのリアクターにアルファマターを注入することで、自分のエネルギー供給を直接増やせます。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/generator.png",
+      "width": 24,
+      "text": "アルファマターを消費してエネルギー供給を増やす**発電機**を建造することもできます。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/power-switch.png",
+      "width": 36,
+      "text": "使っていないストラクトを**停止**して、エネルギーの使用量を管理しましょう。"
+    }
+  ]
+}

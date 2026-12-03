@@ -82,6 +82,14 @@ module.exports = {
       "    __ja.account.bindDownload(this);\n",
     ],
   ],
+  // The Performance Review, ticker and Journal look their words up by key
+  // (js/i18n/Copy.js). Japanese is ja/copy/, through the runtime, and it is the
+  // page's language whatever the browser's: the Journal reads
+  // /data/journal/ja/ (ja/public/data/journal/ja/).
+  'js/i18n/Copy.js': [
+    ['  en: {...enUi, ...enObjectives, ...enSequences},\n};', '  en: {...enUi, ...enObjectives, ...enSequences},\n  ja: __ja.copy,\n};'],
+    ["const language = (globalThis.navigator?.language ?? 'en').slice(0, 2).toLowerCase();", "const language = 'ja';"],
+  ],
   'js/telemetry/OnboardingTelemetry.js': [
     // Onboarding and tutorial runs are reported under this interface's own name.
     ["ONBOARDING_INTERFACE_NAME = 'structs-webapp'", `ONBOARDING_INTERFACE_NAME = '${guild.telemetry}'`],

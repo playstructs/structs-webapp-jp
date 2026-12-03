@@ -21,8 +21,8 @@
   "'Refinery Active'": "'精製所 稼働中'",
   "<div>${oreRefining} Ore refining.</div>": "<div>精製中の鉱石: ${oreRefining}</div>",
   "'Power Generation'": "'発電量'",
-  "Alpha Matter: ${dataset.fuel}<br>": "アルファマター: ${dataset.fuel}<br>",
-  "Power Generation: ${this.numberFormatter.format(dataset.energy)}": "発電量: ${this.numberFormatter.format(dataset.energy)}",
+  "Alpha Matter: ${grams}<br>": "アルファマター: ${grams}<br>",
+  "Power Generation: ${watts}": "発電量: ${watts}",
   "CMD Ship on station.<br>": "司令艦が駐留中です。<br>",
   "Planetary Defenses are secured.": "惑星防衛は安全です。",
   "<div>Projected Breach Time:</div>": "<div>予想突破時間:</div>",
@@ -60,9 +60,9 @@
   "`Ore cannot be mined or refined while enemy forces are present.`": "`敵軍がいる間は、鉱石の採掘も精製もできません。`",
   "'Defend'": "'防御'",
   "`Blocks incoming damage and counter-attacks on behalf of another Struct.`": "`別のストラクトの代わりに、ダメージと反撃を受け止めます。`",
-  "`${this.numberFormatter.formatGrouped(headroom)} available.`": "`残り ${this.numberFormatter.formatGrouped(headroom)}。`",
-  "`${this.numberFormatter.formatGrouped(-headroom)} over.`": "`${this.numberFormatter.formatGrouped(-headroom)} 超過。`",
-  "`<br>Using ${this.numberFormatter.formatGrouped(load)} of ${this.numberFormatter.formatGrouped(capacity)} Energy. ${balance}`": "`<br>エネルギー消費 ${this.numberFormatter.formatGrouped(load)} / ${this.numberFormatter.formatGrouped(capacity)}。${balance}`",
+  "? `${watts(headroom)} available.`": "? `残り ${watts(headroom)}。`",
+  ": `${watts(-headroom)} over.`;": ": `${watts(-headroom)} 超過。`;",
+  "return `<br>Using ${watts(load)} of ${watts(capacity)} Energy. ${balance}`;": "return `<br>エネルギー消費 ${watts(load)} / ${watts(capacity)}。${balance}`;",
   "$keep": [
     "kW"
   ]

@@ -1,0 +1,39 @@
+{
+  "id": "howto.action-bar",
+  "title": "アクションバー",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "**アクションバー**では、マスやストラクトの詳しい情報を確認したり、命令を出したりできます。マスを選択するとアクションバーが展開されます。"
+    },
+    {
+      "type": "image",
+      "src": "/img/journal/action-bar.png",
+      "width": 296,
+      "alt": "",
+      "align": "center"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defensive-button.png",
+      "width": 44,
+      "text": "**アクションボタン**でストラクトを配備したり、命令したりできます。ボタンを長押しすると、その行動や能力の情報が表示されます。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/properties-screen.png",
+      "width": 88,
+      "side": "right",
+      "text": "**プロパティ画面**には、状態やパッシブ能力など、ストラクトの情報が表示されます。アイコンを長押しすると、その詳しい情報が表示されます。"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/power-switch.png",
+      "width": 36,
+      "text": "**電源スイッチ**でストラクトを稼働・停止させます。停止中のストラクトはエネルギーを消費しません。"
+    }
+  ]
+}
