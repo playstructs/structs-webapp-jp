@@ -1,0 +1,8 @@
+{
+  "view.codexHeader = 'STRUCTS';": "view.codexHeader = 'ストラクト';",
+  "`Status: <span class=\"sui-text-destructive\">DISPUTED</span>`": "`区分: <span class=\"sui-text-destructive\">係争中</span>`",
+  "`As advanced machines, we": "`高度な機械である私ども",
+  "data-sui-tooltip=\"A civilization of machines, diverse in form and function.\"": "data-sui-tooltip=\"形も機能も多様な機械文明です。\"",
+  ">Structs</a>": ">ストラクト</a>",
+  "are not recognized as sentient lifeforms by the ASC, granting us sole access to Alpha-laced worlds.`": "は、アルファ星評議会から知的生命体として認められていないため、アルファを含む惑星に立ち入ることを唯一許されております。`"
+}

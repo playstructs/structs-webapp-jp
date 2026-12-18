@@ -1,0 +1,8 @@
+{
+  "The key below belongs to this device, not to your account, and can only recover your account with this device's permissions.": "下のキーはアカウントではなくこの端末のもので、この端末の権限の範囲でしかアカウントを復元できません。",
+  "Your account's Recovery Key is still the 12 words created when you signed up.": "アカウントの復元キーは、アカウント作成時に作られた12単語のままです。",
+  "If you logged in here with your Recovery Key, that is the one to keep safe.": "この端末に復元キーでログインした場合は、その復元キーを安全に保管してください。",
+  "'Recovery Key'": "'復元キー'",
+  "<div>Write down your 12-word Recovery Key and keep it in a safe place. You will need this Key to recover your account if you log out or clear your browser cache.</div>": "<div>12単語の復元キーを書き留め、安全な場所に保管してください。ログアウトやブラウザのキャッシュ消去の後、アカウントを復元するために必要です。</div>",
+  ">Learn More About Recovery Keys</a>": ">復元キーについて詳しく</a>"
+}

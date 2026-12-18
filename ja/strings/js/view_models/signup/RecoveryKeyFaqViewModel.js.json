@@ -1,7 +1,6 @@
 {
   "pageHeader.pageLabel = 'About Recovery Keys';": "pageHeader.pageLabel = '復元キーについて';",
   ">What is a Recovery Key?</div>": ">復元キーとは何ですか?</div>",
-  "<div>Your recovery key is the 12-word secret code that was given to you when you created your account.</div>": "<div>復元キーは、アカウント作成時に発行された12単語の秘密のコードです。</div>",
   ">Why do I need my Recovery Key?</div>": ">復元キーはなぜ必要ですか?</div>",
   "<div>In the event that you lose access to your account, you can use your Recovery Key to log in.</div>": "<div>アカウントにアクセスできなくなった場合に、復元キーを使ってログインできます。</div>",
   ">How can I protect my Recovery Key?</div>": ">復元キーはどう守ればよいですか?</div>",
@@ -10,5 +9,6 @@
   "<div>No. If you currently have access to a logged-in device, you can log in a new device by using the <a": "<div>いいえ。ログイン中の端末を使える場合は、 <a",
   ">Login From Another Device</a> option.<br>": ">別の端末からログイン</a>で新しい端末にログインできます。<br>",
   "Note: this option is only available if the logged-in device has Account Management permissions.<br>": "注意: この方法は、ログイン中の端末に「端末の管理」権限がある場合にのみ使えます。<br>",
-  "If you have no currently logged-in devices with Account Management permissions, you will need to use your Recovery Key to log in again.": "「端末の管理」権限を持つログイン中の端末がない場合は、復元キーで再度ログインする必要があります。"
+  "If you have no currently logged-in devices with Account Management permissions, you will need to use your Recovery Key to log in again.": "「端末の管理」権限を持つログイン中の端末がない場合は、復元キーで再度ログインする必要があります。",
+  "<div>Your Recovery Key is a 12-word secret code that is used to restore access to your account.</div>": "<div>復元キーは、アカウントへのアクセスを取り戻すために使う12単語の秘密のコードです。</div>"
 }

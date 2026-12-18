@@ -5,5 +5,6 @@
   ">What is my Recovery Key?</a>": ">復元キーとは?</a>",
   "<span>Recovery Key</span>": "<span>復元キー</span>",
   "placeholder=\"word word word ...\"": "placeholder=\"単語 単語 単語 ...\"",
-  ">Next</button>": ">次へ</button>"
+  ">Next</button>": ">次へ</button>",
+  "data-sui-tooltip=\"Enter all twelve words of your Recovery Key, separated by spaces.\"": "data-sui-tooltip=\"復元キーの12単語すべてを、空白で区切って入力してください。\""
 }
